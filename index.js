@@ -1,6 +1,6 @@
-import { getContext } from '../../extensions.js';
-import { eventSource, event_types } from '../../../script.js';
-import { getGroupMembers } from '../../group-chats.js';
+import { getContext } from '../../../extensions.js';
+import { eventSource, event_types } from '../../../../script.js';
+import { getGroupMembers } from '../../../group-chats.js';
 
 const EXTENSION_ROOT_ID = 'group-compact-panel-root';
 const EXTENSION_LIST_ID = 'group-compact-panel-list';
